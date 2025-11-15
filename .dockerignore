@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+README.md
+CLAUDE.md
+TODO.md
+uploads
+client/node_modules
+client/dist
+.DS_Store
+secrets.env
